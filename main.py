@@ -63,6 +63,32 @@ _REF_PATH = _PROJECT_ROOT / "data" / "policy_reference_scraped.json"
 ROOT_COMPARTMENT_ID = None
 
 
+def _extract_statements(content: str) -> list[str]:
+    """Extract policy statements from file content.
+
+    Supports two formats:
+    - Plain text: one statement per line (# comments and blanks skipped)
+    - JSON (iam_context output): extracts statements from policies[].statements[]
+    """
+    stripped = content.strip()
+    if stripped.startswith("{"):
+        try:
+            data = json.loads(stripped)
+            statements = []
+            for policy in data.get("policies", []):
+                statements.extend(policy.get("statements", []))
+            if statements:
+                print(f"  Detected JSON input — extracted {len(statements)} statements")
+                return statements
+        except (json.JSONDecodeError, AttributeError):
+            pass
+
+    return [
+        line.strip() for line in content.splitlines()
+        if line.strip() and not line.strip().startswith("#")
+    ]
+
+
 # ---------------------------------------------------------------------------
 # Mode 1: Local evaluation (no OCI API)
 # ---------------------------------------------------------------------------
@@ -84,10 +110,9 @@ def main_local() -> None:
     print("\n[2/3] Parsing statements …")
     statements_path = _PROJECT_ROOT / "data" / "statements.txt"
     with open(statements_path, "r") as f:
-        raw_statements = [
-            line.strip() for line in f
-            if line.strip() and not line.strip().startswith("#")
-        ]
+        content = f.read()
+
+    raw_statements = _extract_statements(content)
 
     all_log_entries: list[ParseLogEntry] = []
     parsed_list: list[dict] = []
