@@ -27,6 +27,7 @@ _VERB_RANK: dict[str, int] = {v: i for i, v in enumerate(VERB_HIERARCHY)}
 _VERB_NAMES_SET = frozenset(VERB_HIERARCHY)
 
 _DEFAULT_REF_PATH = Path(__file__).resolve().parent.parent / "data" / "policy_reference_scraped.json"
+_DEFAULT_SUPPLEMENT_PATH = Path(__file__).resolve().parent.parent / "data" / "supplemental_resources.json"
 
 # Regex for a valid OCI permission string (UPPER_SNAKE_CASE, possibly with
 # embedded lowercase like NFSv3).
@@ -38,6 +39,10 @@ class PermissionIndex:
     """Pre-computed index for fast OCI permission lookups."""
 
     # --- core lookup maps --------------------------------------------------
+
+    # Resource name aliases: maps alternate names to canonical names.
+    #   "group-membership" → "group-memberships"
+    resource_aliases: dict[str, str] = field(default_factory=dict)
 
     # Resource resolution: any resource name → frozenset of individual types.
     #   "all-resources"      → every known individual type
@@ -66,9 +71,11 @@ class PermissionIndex:
     def expand_resource(self, resource_name: str) -> frozenset[str]:
         """Resolve *resource_name* to a set of individual resource types.
 
-        Falls back to treating the name as a single individual type if unknown.
+        Checks aliases first, then falls back to treating the name as a
+        single individual type if unknown.
         """
-        return self.resource_expand.get(resource_name, frozenset({resource_name}))
+        canonical = self.resource_aliases.get(resource_name, resource_name)
+        return self.resource_expand.get(canonical, frozenset({canonical}))
 
     def get_permissions(self, resource_type: str, verb: str) -> frozenset[str]:
         """Return the *cumulative* permissions for a (resource_type, verb) pair."""
@@ -221,7 +228,10 @@ def _is_scraping_artifact(resource_type: str) -> bool:
     return resource_type.lower() in _VERB_NAMES_SET
 
 
-def build_index(reference_path: str | Path | None = None) -> PermissionIndex:
+def build_index(
+    reference_path: str | Path | None = None,
+    supplement_path: str | Path | None = None,
+) -> PermissionIndex:
     """Build a :class:`PermissionIndex` from the scraped policy reference JSON.
 
     Parameters
@@ -229,10 +239,30 @@ def build_index(reference_path: str | Path | None = None) -> PermissionIndex:
     reference_path:
         Path to ``policy_reference_scraped.json``.  Defaults to
         ``<project>/data/policy_reference_scraped.json``.
+    supplement_path:
+        Path to ``supplemental_resources.json``.  If the file exists, its
+        services are appended to the reference data and its aliases are
+        registered.  Defaults to ``<project>/data/supplemental_resources.json``.
     """
     if reference_path is None:
         reference_path = _DEFAULT_REF_PATH
+    if supplement_path is None:
+        supplement_path = _DEFAULT_SUPPLEMENT_PATH
     ref = _load_reference(reference_path)
+
+    # Merge supplemental resource definitions if file exists
+    resource_aliases: dict[str, str] = {}
+    supplement_file = Path(supplement_path)
+    if supplement_file.exists():
+        supplement = _load_reference(supplement_file)
+        resource_aliases = supplement.get("aliases", {})
+        ref_services = ref.setdefault("services", [])
+        for svc in supplement.get("services", []):
+            ref_services.append(svc)
+        logger.info(
+            "Loaded supplement: %d aliases, %d services",
+            len(resource_aliases), len(supplement.get("services", [])),
+        )
 
     warnings: list[str] = []
 
@@ -421,6 +451,7 @@ def build_index(reference_path: str | Path | None = None) -> PermissionIndex:
 
     # ----- assemble the index ---------------------------------------------
     index = PermissionIndex(
+        resource_aliases=resource_aliases,
         resource_expand=frozen_expand,
         verb_permissions=verb_permissions,
         permission_to_apis=dict(perm_to_apis),
