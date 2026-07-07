@@ -89,6 +89,41 @@ def _extract_statements(content: str) -> list[str]:
     ]
 
 
+def _build_users_from_grants(grants: list[PermissionGrant]) -> list[UserContext]:
+    """Build synthetic UserContexts from principals found in grants.
+
+    Creates one UserContext per unique group and dynamic-group, so that
+    effective permission resolution shows results for each principal.
+    """
+    groups: set[str] = set()
+    dynamic_groups: set[str] = set()
+
+    for g in grants:
+        pt = g.principal_type.lower()
+        if pt == "group":
+            groups.update(g.principals)
+        elif pt == "dynamic-group":
+            dynamic_groups.update(g.principals)
+
+    users: list[UserContext] = []
+
+    for group_name in sorted(groups):
+        users.append(UserContext(
+            user_id=f"synthetic:group:{group_name}",
+            user_name=f"[group] {group_name}",
+            groups={group_name},
+        ))
+
+    for dg_name in sorted(dynamic_groups):
+        users.append(UserContext(
+            user_id=f"synthetic:dg:{dg_name}",
+            user_name=f"[dynamic-group] {dg_name}",
+            dynamic_groups={dg_name},
+        ))
+
+    return users
+
+
 # ---------------------------------------------------------------------------
 # Mode 1: Local evaluation (no OCI API)
 # ---------------------------------------------------------------------------
@@ -139,26 +174,16 @@ def main_local() -> None:
     for i, g in enumerate(grants, 1):
         _print_grant(i, g)
 
-    # 4. Demo: resolve for sample users and output IAM-like JSON
+    # 4. Resolve effective permissions per principal found in grants
     print("\n[4/4] Generating IAM-like policy documents …")
-    demo_users = [
-        UserContext(
-            user_id="demo:admin",
-            user_name="admin_user",
-            groups={"Administrators", "NetworkAdmins"},
-        ),
-        UserContext(
-            user_id="demo:viewer",
-            user_name="viewer_user",
-            groups={"Viewers"},
-        ),
-        UserContext(
-            user_id="demo:nobody",
-            user_name="nobody_user",
-            groups=set(),
-        ),
-    ]
-    results = resolve_effective_all_users(grants, demo_users)
+    users = _build_users_from_grants(grants)
+    if not users:
+        print("  No principals found in grants — skipping effective permissions.")
+        print("\n" + "=" * 70)
+        print(f"  Total: {len(grants)} grants from {len(raw_statements)} statements")
+        print("=" * 70)
+        return
+    results = resolve_effective_all_users(grants, users)
     iam_docs = all_users_to_iam_policies(results)
 
     output_path = _PROJECT_ROOT / "data" / "effective_permissions.json"
