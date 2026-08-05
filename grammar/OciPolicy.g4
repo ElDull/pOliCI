@@ -101,11 +101,36 @@ conditionLhs
   : conditionIdentifier (DOT conditionIdentifier)*
   ;
 
-// In conditions, path segments can be reserved words (e.g. target.group.name, request.principal.id)
+// In conditions, path segments can be any of Oracle's condition-variable names
+// (e.g. target.group.name, target.dynamic-group.name, target.compartment.id),
+// which are not restricted from colliding with our statement-syntax keywords.
 conditionIdentifier
   : IDENTIFIER
   | GROUP
   | ID
+  | DYNAMIC_GROUP
+  | COMPARTMENT
+  | TENANCY
+  | SERVICE
+  | ALL
+  | ANY
+  | AS
+  | TO
+  | IN
+  | OF
+  | WHERE
+  | INSPECT
+  | READ
+  | USE
+  | MANAGE
+  | ALLOW
+  | DENY
+  | ENDORSE
+  | ADMIT
+  | DEFINE
+  | ANY_USER
+  | ANY_GROUP
+  | ANY_TENANCY
   ;
 
 singleCondition
