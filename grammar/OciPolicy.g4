@@ -17,7 +17,7 @@ definableType
   ;
 
 accessStatement
-  : effect subject principalSpec? TO verb resource IN location whereClause?
+  : effect subject principalSpec? admitSpec? TO verb resource IN location whereClause?
   ;
 
 effect
@@ -32,11 +32,17 @@ subject
   | DYNAMIC_GROUP
   | ANY_USER
   | ANY_GROUP
+  | SERVICE
   ;
 
 principalSpec
   : principalList
   | ID principalOcid=ocid
+  ;
+
+// Admit statements reference the endorsing (source) tenancy: "... of tenancy <alias> to ..."
+admitSpec
+  : OF TENANCY sourceTenancy=identifier
   ;
 
 principalList
@@ -61,6 +67,7 @@ resourceId
 
 location
   : TENANCY
+  | COMPARTMENT ID compartmentOcid=ocid
   | COMPARTMENT compartmentPath
   | ANY_TENANCY
   ;
@@ -134,8 +141,10 @@ GROUP      : G R O U P ;
 DYNAMIC_GROUP : D Y N A M I C '-' G R O U P ;
 ANY_USER   : A N Y '-' U S E R ;
 ANY_GROUP  : A N Y '-' G R O U P ;
+SERVICE    : S E R V I C E ;
 TO         : T O ;
 IN         : I N ;
+OF         : O F ;
 TENANCY    : T E N A N C Y ;
 COMPARTMENT : C O M P A R T M E N T ;
 WHERE      : W H E R E ;

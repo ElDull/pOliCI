@@ -146,6 +146,8 @@ class ToDictVisitor(OciPolicyVisitor):
             elif spec.principalOcid is not None:
                 out["principal_type"] = "ocid"
                 out["principals"] = [spec.principalOcid.getText()]
+        if ctx.admitSpec():
+            out["source_tenancy"] = ctx.admitSpec().sourceTenancy.getText()
         if ctx.verb():
             out["verb"] = ctx.verb().getText()
         if ctx.resource() and ctx.resource().resourceId():
@@ -158,6 +160,10 @@ class ToDictVisitor(OciPolicyVisitor):
             elif loc.ANY_TENANCY():
                 out["location_type"] = "any-tenancy"
                 out["compartment"] = "any-tenancy"
+            elif loc.COMPARTMENT() and loc.compartmentOcid is not None:
+                out["location_type"] = "compartment"
+                out["compartment_type"] = "ocid"
+                out["compartment"] = loc.compartmentOcid.getText()
             elif loc.COMPARTMENT() and loc.compartmentPath():
                 out["location_type"] = "compartment"
                 path_parts = [c.getText() for c in loc.compartmentPath().identifier()]

@@ -71,6 +71,15 @@ class OciPolicyListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by OciPolicyParser#admitSpec.
+    def enterAdmitSpec(self, ctx:OciPolicyParser.AdmitSpecContext):
+        pass
+
+    # Exit a parse tree produced by OciPolicyParser#admitSpec.
+    def exitAdmitSpec(self, ctx:OciPolicyParser.AdmitSpecContext):
+        pass
+
+
     # Enter a parse tree produced by OciPolicyParser#principalList.
     def enterPrincipalList(self, ctx:OciPolicyParser.PrincipalListContext):
         pass

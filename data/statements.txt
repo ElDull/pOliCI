@@ -57,5 +57,14 @@ Allow group DatabaseAdmins to manage database-family in compartment Database
 # Endorse statement (cross-tenancy) - EDGE CASE: different verb position
 Endorse group ObjectReaders to read objects in any-tenancy
 
+# Admit statement (cross-tenancy) - EDGE CASE: "of tenancy <alias>" clause pairs with Endorse above
+Admit group ObjectReaders of tenancy SourceTenancy to read objects in compartment SharedData
+
 # Define statement (cross-tenancy) - EDGE CASE
 Define tenancy SourceTenancy as ocid1.tenancy.oc1..sourcetenancyocid
+
+# Service principal subject - EDGE CASE
+Allow service datacatalog to use virtual-network-family in compartment Analytics
+
+# Compartment specified by OCID - EDGE CASE
+Allow group NetworkAdmins to manage all-resources in compartment id ocid1.compartment.oc1..examplecompartmentid
