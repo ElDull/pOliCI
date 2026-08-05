@@ -44,6 +44,11 @@ class OciPolicyVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by OciPolicyParser#admitSpec.
+    def visitAdmitSpec(self, ctx:OciPolicyParser.AdmitSpecContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by OciPolicyParser#principalList.
     def visitPrincipalList(self, ctx:OciPolicyParser.PrincipalListContext):
         return self.visitChildren(ctx)

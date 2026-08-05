@@ -10,68 +10,73 @@ else:
 
 def serializedATN():
     return [
-        4,1,38,185,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        4,1,40,197,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
         6,2,7,7,7,2,8,7,8,2,9,7,9,2,10,7,10,2,11,7,11,2,12,7,12,2,13,7,13,
         2,14,7,14,2,15,7,15,2,16,7,16,2,17,7,17,2,18,7,18,2,19,7,19,2,20,
-        7,20,2,21,7,21,1,0,1,0,3,0,47,8,0,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,
-        2,1,3,1,3,1,3,3,3,60,8,3,1,3,1,3,1,3,1,3,1,3,1,3,3,3,68,8,3,1,4,
-        1,4,1,5,1,5,1,6,1,6,1,6,3,6,77,8,6,1,7,1,7,1,7,5,7,82,8,7,10,7,12,
-        7,85,9,7,1,8,1,8,1,9,1,9,1,10,1,10,1,11,1,11,1,11,1,11,3,11,97,8,
-        11,1,12,1,12,1,12,5,12,102,8,12,10,12,12,12,105,9,12,1,13,1,13,1,
-        13,1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,3,14,121,
-        8,14,1,15,1,15,1,15,5,15,126,8,15,10,15,12,15,129,9,15,1,16,1,16,
-        1,16,1,16,3,16,135,8,16,1,16,1,16,1,16,1,16,3,16,141,8,16,1,16,1,
-        16,1,16,1,16,1,16,1,16,3,16,149,8,16,1,17,1,17,1,17,5,17,154,8,17,
-        10,17,12,17,157,9,17,1,18,1,18,1,19,1,19,1,19,1,19,3,19,165,8,19,
-        1,19,1,19,1,19,1,19,3,19,171,8,19,1,19,1,19,1,19,1,19,1,19,1,19,
-        3,19,179,8,19,1,20,1,20,1,21,1,21,1,21,0,0,22,0,2,4,6,8,10,12,14,
-        16,18,20,22,24,26,28,30,32,34,36,38,40,42,0,6,2,0,6,7,12,12,1,0,
-        1,4,1,0,6,9,1,0,19,22,1,0,32,33,3,0,6,6,18,18,32,32,184,0,46,1,0,
-        0,0,2,48,1,0,0,0,4,54,1,0,0,0,6,56,1,0,0,0,8,69,1,0,0,0,10,71,1,
-        0,0,0,12,76,1,0,0,0,14,78,1,0,0,0,16,86,1,0,0,0,18,88,1,0,0,0,20,
-        90,1,0,0,0,22,96,1,0,0,0,24,98,1,0,0,0,26,106,1,0,0,0,28,120,1,0,
-        0,0,30,122,1,0,0,0,32,148,1,0,0,0,34,150,1,0,0,0,36,158,1,0,0,0,
-        38,178,1,0,0,0,40,180,1,0,0,0,42,182,1,0,0,0,44,47,3,2,1,0,45,47,
-        3,6,3,0,46,44,1,0,0,0,46,45,1,0,0,0,47,1,1,0,0,0,48,49,5,5,0,0,49,
-        50,3,4,2,0,50,51,3,40,20,0,51,52,5,17,0,0,52,53,3,42,21,0,53,3,1,
-        0,0,0,54,55,7,0,0,0,55,5,1,0,0,0,56,57,3,8,4,0,57,59,3,10,5,0,58,
-        60,3,12,6,0,59,58,1,0,0,0,59,60,1,0,0,0,60,61,1,0,0,0,61,62,5,10,
-        0,0,62,63,3,16,8,0,63,64,3,18,9,0,64,65,5,11,0,0,65,67,3,22,11,0,
-        66,68,3,26,13,0,67,66,1,0,0,0,67,68,1,0,0,0,68,7,1,0,0,0,69,70,7,
-        1,0,0,70,9,1,0,0,0,71,72,7,2,0,0,72,11,1,0,0,0,73,77,3,14,7,0,74,
-        75,5,18,0,0,75,77,3,42,21,0,76,73,1,0,0,0,76,74,1,0,0,0,77,13,1,
-        0,0,0,78,83,3,40,20,0,79,80,5,26,0,0,80,82,3,40,20,0,81,79,1,0,0,
-        0,82,85,1,0,0,0,83,81,1,0,0,0,83,84,1,0,0,0,84,15,1,0,0,0,85,83,
-        1,0,0,0,86,87,7,3,0,0,87,17,1,0,0,0,88,89,3,20,10,0,89,19,1,0,0,
-        0,90,91,7,4,0,0,91,21,1,0,0,0,92,97,5,12,0,0,93,94,5,13,0,0,94,97,
-        3,24,12,0,95,97,5,23,0,0,96,92,1,0,0,0,96,93,1,0,0,0,96,95,1,0,0,
-        0,97,23,1,0,0,0,98,103,3,40,20,0,99,100,5,27,0,0,100,102,3,40,20,
-        0,101,99,1,0,0,0,102,105,1,0,0,0,103,101,1,0,0,0,103,104,1,0,0,0,
-        104,25,1,0,0,0,105,103,1,0,0,0,106,107,5,14,0,0,107,108,3,28,14,
-        0,108,27,1,0,0,0,109,110,5,15,0,0,110,111,5,24,0,0,111,112,3,30,
-        15,0,112,113,5,25,0,0,113,121,1,0,0,0,114,115,5,16,0,0,115,116,5,
-        24,0,0,116,117,3,30,15,0,117,118,5,25,0,0,118,121,1,0,0,0,119,121,
-        3,38,19,0,120,109,1,0,0,0,120,114,1,0,0,0,120,119,1,0,0,0,121,29,
-        1,0,0,0,122,127,3,32,16,0,123,124,5,26,0,0,124,126,3,32,16,0,125,
-        123,1,0,0,0,126,129,1,0,0,0,127,125,1,0,0,0,127,128,1,0,0,0,128,
-        31,1,0,0,0,129,127,1,0,0,0,130,131,3,34,17,0,131,134,5,29,0,0,132,
-        135,5,34,0,0,133,135,3,42,21,0,134,132,1,0,0,0,134,133,1,0,0,0,135,
-        149,1,0,0,0,136,137,3,34,17,0,137,140,5,30,0,0,138,141,5,34,0,0,
-        139,141,3,42,21,0,140,138,1,0,0,0,140,139,1,0,0,0,141,149,1,0,0,
-        0,142,143,3,34,17,0,143,144,5,35,0,0,144,149,1,0,0,0,145,146,3,34,
-        17,0,146,147,5,36,0,0,147,149,1,0,0,0,148,130,1,0,0,0,148,136,1,
-        0,0,0,148,142,1,0,0,0,148,145,1,0,0,0,149,33,1,0,0,0,150,155,3,36,
-        18,0,151,152,5,28,0,0,152,154,3,36,18,0,153,151,1,0,0,0,154,157,
-        1,0,0,0,155,153,1,0,0,0,155,156,1,0,0,0,156,35,1,0,0,0,157,155,1,
-        0,0,0,158,159,7,5,0,0,159,37,1,0,0,0,160,161,3,34,17,0,161,164,5,
-        29,0,0,162,165,5,34,0,0,163,165,3,42,21,0,164,162,1,0,0,0,164,163,
-        1,0,0,0,165,179,1,0,0,0,166,167,3,34,17,0,167,170,5,30,0,0,168,171,
-        5,34,0,0,169,171,3,42,21,0,170,168,1,0,0,0,170,169,1,0,0,0,171,179,
-        1,0,0,0,172,173,3,34,17,0,173,174,5,35,0,0,174,179,1,0,0,0,175,176,
-        3,34,17,0,176,177,5,36,0,0,177,179,1,0,0,0,178,160,1,0,0,0,178,166,
-        1,0,0,0,178,172,1,0,0,0,178,175,1,0,0,0,179,39,1,0,0,0,180,181,5,
-        32,0,0,181,41,1,0,0,0,182,183,5,31,0,0,183,43,1,0,0,0,16,46,59,67,
-        76,83,96,103,120,127,134,140,148,155,164,170,178
+        7,20,2,21,7,21,2,22,7,22,1,0,1,0,3,0,49,8,0,1,1,1,1,1,1,1,1,1,1,
+        1,1,1,2,1,2,1,3,1,3,1,3,3,3,62,8,3,1,3,3,3,65,8,3,1,3,1,3,1,3,1,
+        3,1,3,1,3,3,3,73,8,3,1,4,1,4,1,5,1,5,1,6,1,6,1,6,3,6,82,8,6,1,7,
+        1,7,1,7,1,7,1,8,1,8,1,8,5,8,91,8,8,10,8,12,8,94,9,8,1,9,1,9,1,10,
+        1,10,1,11,1,11,1,12,1,12,1,12,1,12,1,12,1,12,1,12,3,12,109,8,12,
+        1,13,1,13,1,13,5,13,114,8,13,10,13,12,13,117,9,13,1,14,1,14,1,14,
+        1,15,1,15,1,15,1,15,1,15,1,15,1,15,1,15,1,15,1,15,1,15,3,15,133,
+        8,15,1,16,1,16,1,16,5,16,138,8,16,10,16,12,16,141,9,16,1,17,1,17,
+        1,17,1,17,3,17,147,8,17,1,17,1,17,1,17,1,17,3,17,153,8,17,1,17,1,
+        17,1,17,1,17,1,17,1,17,3,17,161,8,17,1,18,1,18,1,18,5,18,166,8,18,
+        10,18,12,18,169,9,18,1,19,1,19,1,20,1,20,1,20,1,20,3,20,177,8,20,
+        1,20,1,20,1,20,1,20,3,20,183,8,20,1,20,1,20,1,20,1,20,1,20,1,20,
+        3,20,191,8,20,1,21,1,21,1,22,1,22,1,22,0,0,23,0,2,4,6,8,10,12,14,
+        16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,0,6,2,0,6,7,14,14,1,
+        0,1,4,1,0,6,10,1,0,21,24,1,0,34,35,2,0,1,25,34,34,197,0,48,1,0,0,
+        0,2,50,1,0,0,0,4,56,1,0,0,0,6,58,1,0,0,0,8,74,1,0,0,0,10,76,1,0,
+        0,0,12,81,1,0,0,0,14,83,1,0,0,0,16,87,1,0,0,0,18,95,1,0,0,0,20,97,
+        1,0,0,0,22,99,1,0,0,0,24,108,1,0,0,0,26,110,1,0,0,0,28,118,1,0,0,
+        0,30,132,1,0,0,0,32,134,1,0,0,0,34,160,1,0,0,0,36,162,1,0,0,0,38,
+        170,1,0,0,0,40,190,1,0,0,0,42,192,1,0,0,0,44,194,1,0,0,0,46,49,3,
+        2,1,0,47,49,3,6,3,0,48,46,1,0,0,0,48,47,1,0,0,0,49,1,1,0,0,0,50,
+        51,5,5,0,0,51,52,3,4,2,0,52,53,3,42,21,0,53,54,5,19,0,0,54,55,3,
+        44,22,0,55,3,1,0,0,0,56,57,7,0,0,0,57,5,1,0,0,0,58,59,3,8,4,0,59,
+        61,3,10,5,0,60,62,3,12,6,0,61,60,1,0,0,0,61,62,1,0,0,0,62,64,1,0,
+        0,0,63,65,3,14,7,0,64,63,1,0,0,0,64,65,1,0,0,0,65,66,1,0,0,0,66,
+        67,5,11,0,0,67,68,3,18,9,0,68,69,3,20,10,0,69,70,5,12,0,0,70,72,
+        3,24,12,0,71,73,3,28,14,0,72,71,1,0,0,0,72,73,1,0,0,0,73,7,1,0,0,
+        0,74,75,7,1,0,0,75,9,1,0,0,0,76,77,7,2,0,0,77,11,1,0,0,0,78,82,3,
+        16,8,0,79,80,5,20,0,0,80,82,3,44,22,0,81,78,1,0,0,0,81,79,1,0,0,
+        0,82,13,1,0,0,0,83,84,5,13,0,0,84,85,5,14,0,0,85,86,3,42,21,0,86,
+        15,1,0,0,0,87,92,3,42,21,0,88,89,5,28,0,0,89,91,3,42,21,0,90,88,
+        1,0,0,0,91,94,1,0,0,0,92,90,1,0,0,0,92,93,1,0,0,0,93,17,1,0,0,0,
+        94,92,1,0,0,0,95,96,7,3,0,0,96,19,1,0,0,0,97,98,3,22,11,0,98,21,
+        1,0,0,0,99,100,7,4,0,0,100,23,1,0,0,0,101,109,5,14,0,0,102,103,5,
+        15,0,0,103,104,5,20,0,0,104,109,3,44,22,0,105,106,5,15,0,0,106,109,
+        3,26,13,0,107,109,5,25,0,0,108,101,1,0,0,0,108,102,1,0,0,0,108,105,
+        1,0,0,0,108,107,1,0,0,0,109,25,1,0,0,0,110,115,3,42,21,0,111,112,
+        5,29,0,0,112,114,3,42,21,0,113,111,1,0,0,0,114,117,1,0,0,0,115,113,
+        1,0,0,0,115,116,1,0,0,0,116,27,1,0,0,0,117,115,1,0,0,0,118,119,5,
+        16,0,0,119,120,3,30,15,0,120,29,1,0,0,0,121,122,5,17,0,0,122,123,
+        5,26,0,0,123,124,3,32,16,0,124,125,5,27,0,0,125,133,1,0,0,0,126,
+        127,5,18,0,0,127,128,5,26,0,0,128,129,3,32,16,0,129,130,5,27,0,0,
+        130,133,1,0,0,0,131,133,3,40,20,0,132,121,1,0,0,0,132,126,1,0,0,
+        0,132,131,1,0,0,0,133,31,1,0,0,0,134,139,3,34,17,0,135,136,5,28,
+        0,0,136,138,3,34,17,0,137,135,1,0,0,0,138,141,1,0,0,0,139,137,1,
+        0,0,0,139,140,1,0,0,0,140,33,1,0,0,0,141,139,1,0,0,0,142,143,3,36,
+        18,0,143,146,5,31,0,0,144,147,5,36,0,0,145,147,3,44,22,0,146,144,
+        1,0,0,0,146,145,1,0,0,0,147,161,1,0,0,0,148,149,3,36,18,0,149,152,
+        5,32,0,0,150,153,5,36,0,0,151,153,3,44,22,0,152,150,1,0,0,0,152,
+        151,1,0,0,0,153,161,1,0,0,0,154,155,3,36,18,0,155,156,5,37,0,0,156,
+        161,1,0,0,0,157,158,3,36,18,0,158,159,5,38,0,0,159,161,1,0,0,0,160,
+        142,1,0,0,0,160,148,1,0,0,0,160,154,1,0,0,0,160,157,1,0,0,0,161,
+        35,1,0,0,0,162,167,3,38,19,0,163,164,5,30,0,0,164,166,3,38,19,0,
+        165,163,1,0,0,0,166,169,1,0,0,0,167,165,1,0,0,0,167,168,1,0,0,0,
+        168,37,1,0,0,0,169,167,1,0,0,0,170,171,7,5,0,0,171,39,1,0,0,0,172,
+        173,3,36,18,0,173,176,5,31,0,0,174,177,5,36,0,0,175,177,3,44,22,
+        0,176,174,1,0,0,0,176,175,1,0,0,0,177,191,1,0,0,0,178,179,3,36,18,
+        0,179,182,5,32,0,0,180,183,5,36,0,0,181,183,3,44,22,0,182,180,1,
+        0,0,0,182,181,1,0,0,0,183,191,1,0,0,0,184,185,3,36,18,0,185,186,
+        5,37,0,0,186,191,1,0,0,0,187,188,3,36,18,0,188,189,5,38,0,0,189,
+        191,1,0,0,0,190,172,1,0,0,0,190,178,1,0,0,0,190,184,1,0,0,0,190,
+        187,1,0,0,0,191,41,1,0,0,0,192,193,5,34,0,0,193,43,1,0,0,0,194,195,
+        5,33,0,0,195,45,1,0,0,0,17,48,61,64,72,81,92,108,115,132,139,146,
+        152,160,167,176,182,190
     ]
 
 class OciPolicyParser ( Parser ):
@@ -90,16 +95,17 @@ class OciPolicyParser ( Parser ):
                      "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                      "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                      "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
-                     "'{'", "'}'", "','", "':'", "'.'", "'='", "'!='" ]
+                     "<INVALID>", "<INVALID>", "'{'", "'}'", "','", "':'", 
+                     "'.'", "'='", "'!='" ]
 
     symbolicNames = [ "<INVALID>", "ALLOW", "DENY", "ENDORSE", "ADMIT", 
                       "DEFINE", "GROUP", "DYNAMIC_GROUP", "ANY_USER", "ANY_GROUP", 
-                      "TO", "IN", "TENANCY", "COMPARTMENT", "WHERE", "ALL", 
-                      "ANY", "AS", "ID", "INSPECT", "READ", "USE", "MANAGE", 
-                      "ANY_TENANCY", "LBRACE", "RBRACE", "COMMA", "COLON", 
-                      "DOT", "EQ", "NEQ", "OCID", "IDENTIFIER", "ALL_RESOURCES", 
-                      "STRING", "REGEX_MATCH", "NEQ_REGEX_MATCH", "WS", 
-                      "NEWLINE" ]
+                      "SERVICE", "TO", "IN", "OF", "TENANCY", "COMPARTMENT", 
+                      "WHERE", "ALL", "ANY", "AS", "ID", "INSPECT", "READ", 
+                      "USE", "MANAGE", "ANY_TENANCY", "LBRACE", "RBRACE", 
+                      "COMMA", "COLON", "DOT", "EQ", "NEQ", "OCID", "IDENTIFIER", 
+                      "ALL_RESOURCES", "STRING", "REGEX_MATCH", "NEQ_REGEX_MATCH", 
+                      "WS", "NEWLINE" ]
 
     RULE_policyStatement = 0
     RULE_defineStatement = 1
@@ -108,27 +114,28 @@ class OciPolicyParser ( Parser ):
     RULE_effect = 4
     RULE_subject = 5
     RULE_principalSpec = 6
-    RULE_principalList = 7
-    RULE_verb = 8
-    RULE_resource = 9
-    RULE_resourceId = 10
-    RULE_location = 11
-    RULE_compartmentPath = 12
-    RULE_whereClause = 13
-    RULE_condition = 14
-    RULE_conditionList = 15
-    RULE_conditionExpr = 16
-    RULE_conditionLhs = 17
-    RULE_conditionIdentifier = 18
-    RULE_singleCondition = 19
-    RULE_identifier = 20
-    RULE_ocid = 21
+    RULE_admitSpec = 7
+    RULE_principalList = 8
+    RULE_verb = 9
+    RULE_resource = 10
+    RULE_resourceId = 11
+    RULE_location = 12
+    RULE_compartmentPath = 13
+    RULE_whereClause = 14
+    RULE_condition = 15
+    RULE_conditionList = 16
+    RULE_conditionExpr = 17
+    RULE_conditionLhs = 18
+    RULE_conditionIdentifier = 19
+    RULE_singleCondition = 20
+    RULE_identifier = 21
+    RULE_ocid = 22
 
     ruleNames =  [ "policyStatement", "defineStatement", "definableType", 
                    "accessStatement", "effect", "subject", "principalSpec", 
-                   "principalList", "verb", "resource", "resourceId", "location", 
-                   "compartmentPath", "whereClause", "condition", "conditionList", 
-                   "conditionExpr", "conditionLhs", "conditionIdentifier", 
+                   "admitSpec", "principalList", "verb", "resource", "resourceId", 
+                   "location", "compartmentPath", "whereClause", "condition", 
+                   "conditionList", "conditionExpr", "conditionLhs", "conditionIdentifier", 
                    "singleCondition", "identifier", "ocid" ]
 
     EOF = Token.EOF
@@ -141,35 +148,37 @@ class OciPolicyParser ( Parser ):
     DYNAMIC_GROUP=7
     ANY_USER=8
     ANY_GROUP=9
-    TO=10
-    IN=11
-    TENANCY=12
-    COMPARTMENT=13
-    WHERE=14
-    ALL=15
-    ANY=16
-    AS=17
-    ID=18
-    INSPECT=19
-    READ=20
-    USE=21
-    MANAGE=22
-    ANY_TENANCY=23
-    LBRACE=24
-    RBRACE=25
-    COMMA=26
-    COLON=27
-    DOT=28
-    EQ=29
-    NEQ=30
-    OCID=31
-    IDENTIFIER=32
-    ALL_RESOURCES=33
-    STRING=34
-    REGEX_MATCH=35
-    NEQ_REGEX_MATCH=36
-    WS=37
-    NEWLINE=38
+    SERVICE=10
+    TO=11
+    IN=12
+    OF=13
+    TENANCY=14
+    COMPARTMENT=15
+    WHERE=16
+    ALL=17
+    ANY=18
+    AS=19
+    ID=20
+    INSPECT=21
+    READ=22
+    USE=23
+    MANAGE=24
+    ANY_TENANCY=25
+    LBRACE=26
+    RBRACE=27
+    COMMA=28
+    COLON=29
+    DOT=30
+    EQ=31
+    NEQ=32
+    OCID=33
+    IDENTIFIER=34
+    ALL_RESOURCES=35
+    STRING=36
+    REGEX_MATCH=37
+    NEQ_REGEX_MATCH=38
+    WS=39
+    NEWLINE=40
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -220,17 +229,17 @@ class OciPolicyParser ( Parser ):
         localctx = OciPolicyParser.PolicyStatementContext(self, self._ctx, self.state)
         self.enterRule(localctx, 0, self.RULE_policyStatement)
         try:
-            self.state = 46
+            self.state = 48
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [5]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 44
+                self.state = 46
                 self.defineStatement()
                 pass
             elif token in [1, 2, 3, 4]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 45
+                self.state = 47
                 self.accessStatement()
                 pass
             else:
@@ -298,15 +307,15 @@ class OciPolicyParser ( Parser ):
         self.enterRule(localctx, 2, self.RULE_defineStatement)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 48
-            self.match(OciPolicyParser.DEFINE)
-            self.state = 49
-            self.definableType()
             self.state = 50
-            localctx.alias = self.identifier()
+            self.match(OciPolicyParser.DEFINE)
             self.state = 51
-            self.match(OciPolicyParser.AS)
+            self.definableType()
             self.state = 52
+            localctx.alias = self.identifier()
+            self.state = 53
+            self.match(OciPolicyParser.AS)
+            self.state = 54
             localctx.value = self.ocid()
         except RecognitionException as re:
             localctx.exception = re
@@ -360,9 +369,9 @@ class OciPolicyParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 54
+            self.state = 56
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 4288) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 16576) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
@@ -413,6 +422,10 @@ class OciPolicyParser ( Parser ):
             return self.getTypedRuleContext(OciPolicyParser.PrincipalSpecContext,0)
 
 
+        def admitSpec(self):
+            return self.getTypedRuleContext(OciPolicyParser.AdmitSpecContext,0)
+
+
         def whereClause(self):
             return self.getTypedRuleContext(OciPolicyParser.WhereClauseContext,0)
 
@@ -444,33 +457,41 @@ class OciPolicyParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 56
+            self.state = 58
             self.effect()
-            self.state = 57
-            self.subject()
             self.state = 59
+            self.subject()
+            self.state = 61
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            if _la==18 or _la==32:
-                self.state = 58
+            if _la==20 or _la==34:
+                self.state = 60
                 self.principalSpec()
 
 
-            self.state = 61
-            self.match(OciPolicyParser.TO)
-            self.state = 62
-            self.verb()
-            self.state = 63
-            self.resource()
             self.state = 64
-            self.match(OciPolicyParser.IN)
-            self.state = 65
-            self.location()
-            self.state = 67
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            if _la==14:
-                self.state = 66
+            if _la==13:
+                self.state = 63
+                self.admitSpec()
+
+
+            self.state = 66
+            self.match(OciPolicyParser.TO)
+            self.state = 67
+            self.verb()
+            self.state = 68
+            self.resource()
+            self.state = 69
+            self.match(OciPolicyParser.IN)
+            self.state = 70
+            self.location()
+            self.state = 72
+            self._errHandler.sync(self)
+            _la = self._input.LA(1)
+            if _la==16:
+                self.state = 71
                 self.whereClause()
 
 
@@ -529,7 +550,7 @@ class OciPolicyParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 69
+            self.state = 74
             _la = self._input.LA(1)
             if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 30) != 0)):
                 self._errHandler.recoverInline(self)
@@ -564,6 +585,9 @@ class OciPolicyParser ( Parser ):
         def ANY_GROUP(self):
             return self.getToken(OciPolicyParser.ANY_GROUP, 0)
 
+        def SERVICE(self):
+            return self.getToken(OciPolicyParser.SERVICE, 0)
+
         def getRuleIndex(self):
             return OciPolicyParser.RULE_subject
 
@@ -591,9 +615,9 @@ class OciPolicyParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 71
+            self.state = 76
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 960) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 1984) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
@@ -651,24 +675,83 @@ class OciPolicyParser ( Parser ):
         localctx = OciPolicyParser.PrincipalSpecContext(self, self._ctx, self.state)
         self.enterRule(localctx, 12, self.RULE_principalSpec)
         try:
-            self.state = 76
+            self.state = 81
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [32]:
+            if token in [34]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 73
+                self.state = 78
                 self.principalList()
                 pass
-            elif token in [18]:
+            elif token in [20]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 74
+                self.state = 79
                 self.match(OciPolicyParser.ID)
-                self.state = 75
+                self.state = 80
                 localctx.principalOcid = self.ocid()
                 pass
             else:
                 raise NoViableAltException(self)
 
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class AdmitSpecContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+            self.sourceTenancy = None # IdentifierContext
+
+        def OF(self):
+            return self.getToken(OciPolicyParser.OF, 0)
+
+        def TENANCY(self):
+            return self.getToken(OciPolicyParser.TENANCY, 0)
+
+        def identifier(self):
+            return self.getTypedRuleContext(OciPolicyParser.IdentifierContext,0)
+
+
+        def getRuleIndex(self):
+            return OciPolicyParser.RULE_admitSpec
+
+        def enterRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "enterAdmitSpec" ):
+                listener.enterAdmitSpec(self)
+
+        def exitRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "exitAdmitSpec" ):
+                listener.exitAdmitSpec(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitAdmitSpec" ):
+                return visitor.visitAdmitSpec(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def admitSpec(self):
+
+        localctx = OciPolicyParser.AdmitSpecContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 14, self.RULE_admitSpec)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 83
+            self.match(OciPolicyParser.OF)
+            self.state = 84
+            self.match(OciPolicyParser.TENANCY)
+            self.state = 85
+            localctx.sourceTenancy = self.identifier()
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -721,21 +804,21 @@ class OciPolicyParser ( Parser ):
     def principalList(self):
 
         localctx = OciPolicyParser.PrincipalListContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 14, self.RULE_principalList)
+        self.enterRule(localctx, 16, self.RULE_principalList)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 78
+            self.state = 87
             self.identifier()
-            self.state = 83
+            self.state = 92
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while _la==26:
-                self.state = 79
+            while _la==28:
+                self.state = 88
                 self.match(OciPolicyParser.COMMA)
-                self.state = 80
+                self.state = 89
                 self.identifier()
-                self.state = 85
+                self.state = 94
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -790,13 +873,13 @@ class OciPolicyParser ( Parser ):
     def verb(self):
 
         localctx = OciPolicyParser.VerbContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 16, self.RULE_verb)
+        self.enterRule(localctx, 18, self.RULE_verb)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 86
+            self.state = 95
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 7864320) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 31457280) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
@@ -844,10 +927,10 @@ class OciPolicyParser ( Parser ):
     def resource(self):
 
         localctx = OciPolicyParser.ResourceContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 18, self.RULE_resource)
+        self.enterRule(localctx, 20, self.RULE_resource)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 88
+            self.state = 97
             self.resourceId()
         except RecognitionException as re:
             localctx.exception = re
@@ -894,13 +977,13 @@ class OciPolicyParser ( Parser ):
     def resourceId(self):
 
         localctx = OciPolicyParser.ResourceIdContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 20, self.RULE_resourceId)
+        self.enterRule(localctx, 22, self.RULE_resourceId)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 90
+            self.state = 99
             _la = self._input.LA(1)
-            if not(_la==32 or _la==33):
+            if not(_la==34 or _la==35):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
@@ -920,12 +1003,20 @@ class OciPolicyParser ( Parser ):
         def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
             super().__init__(parent, invokingState)
             self.parser = parser
+            self.compartmentOcid = None # OcidContext
 
         def TENANCY(self):
             return self.getToken(OciPolicyParser.TENANCY, 0)
 
         def COMPARTMENT(self):
             return self.getToken(OciPolicyParser.COMPARTMENT, 0)
+
+        def ID(self):
+            return self.getToken(OciPolicyParser.ID, 0)
+
+        def ocid(self):
+            return self.getTypedRuleContext(OciPolicyParser.OcidContext,0)
+
 
         def compartmentPath(self):
             return self.getTypedRuleContext(OciPolicyParser.CompartmentPathContext,0)
@@ -957,30 +1048,41 @@ class OciPolicyParser ( Parser ):
     def location(self):
 
         localctx = OciPolicyParser.LocationContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 22, self.RULE_location)
+        self.enterRule(localctx, 24, self.RULE_location)
         try:
-            self.state = 96
+            self.state = 108
             self._errHandler.sync(self)
-            token = self._input.LA(1)
-            if token in [12]:
+            la_ = self._interp.adaptivePredict(self._input,6,self._ctx)
+            if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 92
+                self.state = 101
                 self.match(OciPolicyParser.TENANCY)
                 pass
-            elif token in [13]:
+
+            elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 93
+                self.state = 102
                 self.match(OciPolicyParser.COMPARTMENT)
-                self.state = 94
+                self.state = 103
+                self.match(OciPolicyParser.ID)
+                self.state = 104
+                localctx.compartmentOcid = self.ocid()
+                pass
+
+            elif la_ == 3:
+                self.enterOuterAlt(localctx, 3)
+                self.state = 105
+                self.match(OciPolicyParser.COMPARTMENT)
+                self.state = 106
                 self.compartmentPath()
                 pass
-            elif token in [23]:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 95
+
+            elif la_ == 4:
+                self.enterOuterAlt(localctx, 4)
+                self.state = 107
                 self.match(OciPolicyParser.ANY_TENANCY)
                 pass
-            else:
-                raise NoViableAltException(self)
+
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1034,21 +1136,21 @@ class OciPolicyParser ( Parser ):
     def compartmentPath(self):
 
         localctx = OciPolicyParser.CompartmentPathContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 24, self.RULE_compartmentPath)
+        self.enterRule(localctx, 26, self.RULE_compartmentPath)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 98
+            self.state = 110
             self.identifier()
-            self.state = 103
+            self.state = 115
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while _la==27:
-                self.state = 99
+            while _la==29:
+                self.state = 111
                 self.match(OciPolicyParser.COLON)
-                self.state = 100
+                self.state = 112
                 self.identifier()
-                self.state = 105
+                self.state = 117
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -1098,12 +1200,12 @@ class OciPolicyParser ( Parser ):
     def whereClause(self):
 
         localctx = OciPolicyParser.WhereClauseContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 26, self.RULE_whereClause)
+        self.enterRule(localctx, 28, self.RULE_whereClause)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 106
+            self.state = 118
             self.match(OciPolicyParser.WHERE)
-            self.state = 107
+            self.state = 119
             self.condition()
         except RecognitionException as re:
             localctx.exception = re
@@ -1164,40 +1266,41 @@ class OciPolicyParser ( Parser ):
     def condition(self):
 
         localctx = OciPolicyParser.ConditionContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 28, self.RULE_condition)
+        self.enterRule(localctx, 30, self.RULE_condition)
         try:
-            self.state = 120
+            self.state = 132
             self._errHandler.sync(self)
-            token = self._input.LA(1)
-            if token in [15]:
+            la_ = self._interp.adaptivePredict(self._input,8,self._ctx)
+            if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 109
+                self.state = 121
                 self.match(OciPolicyParser.ALL)
-                self.state = 110
+                self.state = 122
                 self.match(OciPolicyParser.LBRACE)
-                self.state = 111
+                self.state = 123
                 self.conditionList()
-                self.state = 112
+                self.state = 124
                 self.match(OciPolicyParser.RBRACE)
                 pass
-            elif token in [16]:
+
+            elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 114
+                self.state = 126
                 self.match(OciPolicyParser.ANY)
-                self.state = 115
+                self.state = 127
                 self.match(OciPolicyParser.LBRACE)
-                self.state = 116
+                self.state = 128
                 self.conditionList()
-                self.state = 117
+                self.state = 129
                 self.match(OciPolicyParser.RBRACE)
                 pass
-            elif token in [6, 18, 32]:
+
+            elif la_ == 3:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 119
+                self.state = 131
                 self.singleCondition()
                 pass
-            else:
-                raise NoViableAltException(self)
+
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1251,21 +1354,21 @@ class OciPolicyParser ( Parser ):
     def conditionList(self):
 
         localctx = OciPolicyParser.ConditionListContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 30, self.RULE_conditionList)
+        self.enterRule(localctx, 32, self.RULE_conditionList)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 122
+            self.state = 134
             self.conditionExpr()
-            self.state = 127
+            self.state = 139
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while _la==26:
-                self.state = 123
+            while _la==28:
+                self.state = 135
                 self.match(OciPolicyParser.COMMA)
-                self.state = 124
+                self.state = 136
                 self.conditionExpr()
-                self.state = 129
+                self.state = 141
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -1331,26 +1434,26 @@ class OciPolicyParser ( Parser ):
     def conditionExpr(self):
 
         localctx = OciPolicyParser.ConditionExprContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 32, self.RULE_conditionExpr)
+        self.enterRule(localctx, 34, self.RULE_conditionExpr)
         try:
-            self.state = 148
+            self.state = 160
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,11,self._ctx)
+            la_ = self._interp.adaptivePredict(self._input,12,self._ctx)
             if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 130
+                self.state = 142
                 self.conditionLhs()
-                self.state = 131
+                self.state = 143
                 self.match(OciPolicyParser.EQ)
-                self.state = 134
+                self.state = 146
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
-                if token in [34]:
-                    self.state = 132
+                if token in [36]:
+                    self.state = 144
                     self.match(OciPolicyParser.STRING)
                     pass
-                elif token in [31]:
-                    self.state = 133
+                elif token in [33]:
+                    self.state = 145
                     self.ocid()
                     pass
                 else:
@@ -1360,19 +1463,19 @@ class OciPolicyParser ( Parser ):
 
             elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 136
+                self.state = 148
                 self.conditionLhs()
-                self.state = 137
+                self.state = 149
                 self.match(OciPolicyParser.NEQ)
-                self.state = 140
+                self.state = 152
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
-                if token in [34]:
-                    self.state = 138
+                if token in [36]:
+                    self.state = 150
                     self.match(OciPolicyParser.STRING)
                     pass
-                elif token in [31]:
-                    self.state = 139
+                elif token in [33]:
+                    self.state = 151
                     self.ocid()
                     pass
                 else:
@@ -1382,17 +1485,17 @@ class OciPolicyParser ( Parser ):
 
             elif la_ == 3:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 142
+                self.state = 154
                 self.conditionLhs()
-                self.state = 143
+                self.state = 155
                 self.match(OciPolicyParser.REGEX_MATCH)
                 pass
 
             elif la_ == 4:
                 self.enterOuterAlt(localctx, 4)
-                self.state = 145
+                self.state = 157
                 self.conditionLhs()
-                self.state = 146
+                self.state = 158
                 self.match(OciPolicyParser.NEQ_REGEX_MATCH)
                 pass
 
@@ -1449,21 +1552,21 @@ class OciPolicyParser ( Parser ):
     def conditionLhs(self):
 
         localctx = OciPolicyParser.ConditionLhsContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 34, self.RULE_conditionLhs)
+        self.enterRule(localctx, 36, self.RULE_conditionLhs)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 150
+            self.state = 162
             self.conditionIdentifier()
-            self.state = 155
+            self.state = 167
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while _la==28:
-                self.state = 151
+            while _la==30:
+                self.state = 163
                 self.match(OciPolicyParser.DOT)
-                self.state = 152
+                self.state = 164
                 self.conditionIdentifier()
-                self.state = 157
+                self.state = 169
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -1492,6 +1595,75 @@ class OciPolicyParser ( Parser ):
         def ID(self):
             return self.getToken(OciPolicyParser.ID, 0)
 
+        def DYNAMIC_GROUP(self):
+            return self.getToken(OciPolicyParser.DYNAMIC_GROUP, 0)
+
+        def COMPARTMENT(self):
+            return self.getToken(OciPolicyParser.COMPARTMENT, 0)
+
+        def TENANCY(self):
+            return self.getToken(OciPolicyParser.TENANCY, 0)
+
+        def SERVICE(self):
+            return self.getToken(OciPolicyParser.SERVICE, 0)
+
+        def ALL(self):
+            return self.getToken(OciPolicyParser.ALL, 0)
+
+        def ANY(self):
+            return self.getToken(OciPolicyParser.ANY, 0)
+
+        def AS(self):
+            return self.getToken(OciPolicyParser.AS, 0)
+
+        def TO(self):
+            return self.getToken(OciPolicyParser.TO, 0)
+
+        def IN(self):
+            return self.getToken(OciPolicyParser.IN, 0)
+
+        def OF(self):
+            return self.getToken(OciPolicyParser.OF, 0)
+
+        def WHERE(self):
+            return self.getToken(OciPolicyParser.WHERE, 0)
+
+        def INSPECT(self):
+            return self.getToken(OciPolicyParser.INSPECT, 0)
+
+        def READ(self):
+            return self.getToken(OciPolicyParser.READ, 0)
+
+        def USE(self):
+            return self.getToken(OciPolicyParser.USE, 0)
+
+        def MANAGE(self):
+            return self.getToken(OciPolicyParser.MANAGE, 0)
+
+        def ALLOW(self):
+            return self.getToken(OciPolicyParser.ALLOW, 0)
+
+        def DENY(self):
+            return self.getToken(OciPolicyParser.DENY, 0)
+
+        def ENDORSE(self):
+            return self.getToken(OciPolicyParser.ENDORSE, 0)
+
+        def ADMIT(self):
+            return self.getToken(OciPolicyParser.ADMIT, 0)
+
+        def DEFINE(self):
+            return self.getToken(OciPolicyParser.DEFINE, 0)
+
+        def ANY_USER(self):
+            return self.getToken(OciPolicyParser.ANY_USER, 0)
+
+        def ANY_GROUP(self):
+            return self.getToken(OciPolicyParser.ANY_GROUP, 0)
+
+        def ANY_TENANCY(self):
+            return self.getToken(OciPolicyParser.ANY_TENANCY, 0)
+
         def getRuleIndex(self):
             return OciPolicyParser.RULE_conditionIdentifier
 
@@ -1515,13 +1687,13 @@ class OciPolicyParser ( Parser ):
     def conditionIdentifier(self):
 
         localctx = OciPolicyParser.ConditionIdentifierContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 36, self.RULE_conditionIdentifier)
+        self.enterRule(localctx, 38, self.RULE_conditionIdentifier)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 158
+            self.state = 170
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 4295229504) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 17246978046) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
@@ -1588,26 +1760,26 @@ class OciPolicyParser ( Parser ):
     def singleCondition(self):
 
         localctx = OciPolicyParser.SingleConditionContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 38, self.RULE_singleCondition)
+        self.enterRule(localctx, 40, self.RULE_singleCondition)
         try:
-            self.state = 178
+            self.state = 190
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,15,self._ctx)
+            la_ = self._interp.adaptivePredict(self._input,16,self._ctx)
             if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 160
+                self.state = 172
                 self.conditionLhs()
-                self.state = 161
+                self.state = 173
                 self.match(OciPolicyParser.EQ)
-                self.state = 164
+                self.state = 176
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
-                if token in [34]:
-                    self.state = 162
+                if token in [36]:
+                    self.state = 174
                     self.match(OciPolicyParser.STRING)
                     pass
-                elif token in [31]:
-                    self.state = 163
+                elif token in [33]:
+                    self.state = 175
                     self.ocid()
                     pass
                 else:
@@ -1617,19 +1789,19 @@ class OciPolicyParser ( Parser ):
 
             elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 166
+                self.state = 178
                 self.conditionLhs()
-                self.state = 167
+                self.state = 179
                 self.match(OciPolicyParser.NEQ)
-                self.state = 170
+                self.state = 182
                 self._errHandler.sync(self)
                 token = self._input.LA(1)
-                if token in [34]:
-                    self.state = 168
+                if token in [36]:
+                    self.state = 180
                     self.match(OciPolicyParser.STRING)
                     pass
-                elif token in [31]:
-                    self.state = 169
+                elif token in [33]:
+                    self.state = 181
                     self.ocid()
                     pass
                 else:
@@ -1639,17 +1811,17 @@ class OciPolicyParser ( Parser ):
 
             elif la_ == 3:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 172
+                self.state = 184
                 self.conditionLhs()
-                self.state = 173
+                self.state = 185
                 self.match(OciPolicyParser.REGEX_MATCH)
                 pass
 
             elif la_ == 4:
                 self.enterOuterAlt(localctx, 4)
-                self.state = 175
+                self.state = 187
                 self.conditionLhs()
-                self.state = 176
+                self.state = 188
                 self.match(OciPolicyParser.NEQ_REGEX_MATCH)
                 pass
 
@@ -1696,10 +1868,10 @@ class OciPolicyParser ( Parser ):
     def identifier(self):
 
         localctx = OciPolicyParser.IdentifierContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 40, self.RULE_identifier)
+        self.enterRule(localctx, 42, self.RULE_identifier)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 180
+            self.state = 192
             self.match(OciPolicyParser.IDENTIFIER)
         except RecognitionException as re:
             localctx.exception = re
@@ -1743,10 +1915,10 @@ class OciPolicyParser ( Parser ):
     def ocid(self):
 
         localctx = OciPolicyParser.OcidContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 42, self.RULE_ocid)
+        self.enterRule(localctx, 44, self.RULE_ocid)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 182
+            self.state = 194
             self.match(OciPolicyParser.OCID)
         except RecognitionException as re:
             localctx.exception = re
